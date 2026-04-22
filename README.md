@@ -1,0 +1,2 @@
+# proj_771-learning-management-system--lms--platform
+A comprehensive Learning Management System featuring three distinct dashboards: an Admin dashboard for system management and oversight, a Student dashboard for course access and progress tracking, and a Tutor dashboard for content creation and student management. The system will facilitate online learning through role-based interfaces tailored to e
